@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+    namespace 'dev.mannion.breathing'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'dev.mannion.breathing'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0'
+    }
+    sourceSets.main {
+        manifest.srcFile 'AndroidManifest.xml'
+        java.setSrcDirs(['.'])
+        java.include 'MainActivity.java', 'BreathTimer.java'
+    }
+}
