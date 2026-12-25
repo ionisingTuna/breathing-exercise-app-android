@@ -11,7 +11,5 @@ android {
     }
     sourceSets.main {
         manifest.srcFile 'AndroidManifest.xml'
-        java.setSrcDirs(['.'])
-        java.include 'MainActivity.java', 'BreathTimer.java'
     }
 }
